@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Arithmetic Logic</string>
+    <string name="intro">Saisissez deux nombres, choisissez une opération et suivez la logique étape par étape.</string>
+    <string name="first_number">Premier nombre</string>
+    <string name="second_number">Deuxième nombre</string>
+    <string name="toggle_sign">Changer le signe</string>
+    <string name="error_empty">Saisissez un nombre</string>
+    <string name="error_invalid">Nombre invalide (15 chiffres et 10 décimales au maximum)</string>
+    <string name="operation_title">Opération : %1$s</string>
+    <string name="operation_addition">Addition</string>
+    <string name="operation_subtraction">Soustraction</string>
+    <string name="operation_multiplication">Multiplication</string>
+    <string name="operation_division">Division</string>
+    <string name="operation_remainder">Reste</string>
+    <string name="calculate">Calculer</string>
+    <string name="reset">Effacer</string>
+    <string name="result_title">Résultat</string>
+    <string name="division_by_zero">Division par zéro impossible</string>
+    <string name="steps_title">Logique</string>
+    <string name="step_validation">1. Les deux saisies sont des nombres valides.</string>
+    <string name="step_no_condition">2. Cette opération accepte n\'importe quels nombres.</string>
+    <string name="step_divisor_ok">2. Le diviseur n\'est pas nul : l\'opération est autorisée.</string>
+    <string name="step_divisor_zero">2. Le diviseur est nul : le programme s\'arrête ici.</string>
+    <string name="step_computation">3. Calcul de %1$s.</string>
+    <string name="step_rounded">4. Le quotient est arrondi à %1$d décimales.</string>
+</resources>
